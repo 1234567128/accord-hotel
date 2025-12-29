@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "roomId": 2,
+    "arrivalDate": null,
+    "departureDate": null,
+    "guests": null,
+    "guestName": "MENGATA ETOUBOU RAYANE",
+    "email": "mengatarayane@gmail.com",
+    "phone": "671036025",
+    "address": "Ange rafael",
+    "city": "Yaoundé",
+    "specialRequests": "",
+    "paymentMethod": "hotel",
+    "totalPrice": 75000,
+    "status": "confirmed",
+    "createdAt": "2025-12-29T14:10:09.996Z"
+  }
+]

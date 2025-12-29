@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Suite Royale",
+    "price": 150000,
+    "type": "suite",
+    "capacity": 4,
+    "description": "Suite luxueuse avec vue sur la ville",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Chambre Double Deluxe",
+    "price": 75000,
+    "type": "double",
+    "capacity": 2,
+    "description": "Chambre confortable avec lit king-size",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Chambre Simple Standard",
+    "price": 50000,
+    "type": "simple",
+    "capacity": 1,
+    "description": "Chambre simple économique",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Suite Présidentielle",
+    "price": 250000,
+    "type": "suite",
+    "capacity": 6,
+    "description": "Suite présidentielle avec services VIP",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Chambre Familiale",
+    "price": 100000,
+    "type": "double",
+    "capacity": 3,
+    "description": "Chambre familiale spacieuse",
+    "available": true
+  }
+]
